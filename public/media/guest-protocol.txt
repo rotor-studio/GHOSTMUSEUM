@@ -1,0 +1,2 @@
+Guest Protocol
+Sample placeholder for a future media payload.

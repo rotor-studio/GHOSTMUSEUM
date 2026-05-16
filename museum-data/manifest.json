@@ -1,0 +1,16 @@
+{
+  "id": "museo-huesped",
+  "title": "Ghost Museum",
+  "internalName": "museo-huesped",
+  "tagline": "Institucion distribuida para obras que sobreviven por replicacion voluntaria.",
+  "version": "0.1.0",
+  "manifesto": [
+    "El museo no vive en un edificio ni en una sola URL.",
+    "Cada huesped conserva un fragmento y participa en la continuidad del archivo.",
+    "La replicacion es un acto curatorial, no una propagacion oculta.",
+    "La transparencia tecnica es parte de la obra."
+  ],
+  "curatorialIntent": "Construir una institucion fantasma, distribuida, auditable y hospitalaria para obras digitales en riesgo.",
+  "baseUrl": "http://localhost:3000",
+  "updatedAt": "2026-05-15T00:00:00.000Z"
+}
